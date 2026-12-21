@@ -18,7 +18,7 @@ For development purposes, you can treat this app as a standard Arches project. E
 ### Standard Development Setup
 
 ```bash
-pip install -e '/path/to/arches_bng[dev]'
+pip install -e '/path/to/arches-bng[dev]'
 ```
 
 This installs the app in editable mode, allowing you to make changes and see them reflected immediately without needing to reinstall.
@@ -28,18 +28,18 @@ This installs the app in editable mode, allowing you to make changes and see the
 This repository includes an `arches-containers` project configuration (requires version 1.1.2 or above), so you can import, activate, and start the system as follows:
 
 1. Ensure Docker is installed and running.
-2. Navigate to your workspace directory e.g. `~/workspaces/ahle_workspace`
+2. Navigate to your workspace directory e.g. `~/workspaces/bng_workspace`
 3. Clone this repository if you haven't already.
 4. Import the arches-container project configuration:
 
    ```bash
-   act import -p arches_bng
+   act import -p arches-bng
    ```
 
 5. Activate the project:
 
    ```bash
-   act activate -p arches_bng
+   act activate -p arches-bng
    ```
 
 6. Start the system:
