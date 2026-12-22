@@ -6,7 +6,7 @@ class Migration(migrations.Migration):
 
     dependencies = [
         ("arches_bng", "60001_add_extensions"),
-        ("models", "11179_file_and_geom_search"),
+        ("models", "10804_core_search_filters"),
     ]
 
     def add_bng_component_to_search_view(apps, scheme_editor):
